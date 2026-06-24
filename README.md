@@ -117,26 +117,40 @@ logistics_v3
 
 ```bash
 python logistics_producer.py
+```
 
-3. 启动 Spark Streaming
+---
 
+### 3. 启动 Spark Streaming
+
+```bash
 spark-submit streaming_logistics_v3.py
+```
 
-总结：
-基于 Kafka + Spark 构建实时数据链路
-实现 event-time 语义的流式计算
-使用 watermark 处理乱序数据
-完成端到端数据流：生成 → 处理 → 存储 → 分析
-模拟真实物流业务场景
+---
 
-适用场景
-实时物流监控
-电商订单分析
-数据仓库实时指标计算
-流式ETL系统设计
+### 总结
 
-后续可优化方向
-引入 Flink 进行对比实现
-接入 Redis 做实时缓存层
-加入 Airflow 做调度
-增加 Kafka exactly-once 语义优化
+基于 Kafka + Spark 构建实时数据链路  
+实现 event-time 语义的流式计算  
+使用 watermark 处理乱序数据  
+完成端到端数据流：生成 → 处理 → 存储 → 分析  
+模拟真实物流业务场景  
+
+---
+
+### 适用场景
+
+- 实时物流监控
+- 电商订单分析
+- 数据仓库实时指标计算
+- 流式ETL系统设计
+
+---
+
+### 后续可优化方向
+
+- 引入 Flink 进行对比实现
+- 接入 Redis 做实时缓存层
+- 加入 Airflow 做调度
+- 增加 Kafka exactly-once 语义优化
