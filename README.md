@@ -88,18 +88,22 @@ BI工具（可选：FineBI / Tableau）
 ---
 
 ## 项目结构
+## 项目结构
+
+```text
 logistics-realtime-project/
 │
-├── producer/
-│ └── logistics_producer.py
-│
-├── streaming/
-│ └── streaming_logistics_v3.py
+├── src/
+│   ├── producer/
+│   │   └── logistics_producer.py
+│   ├── streaming/
+│   │   └── streaming_logistics_v3.py
 │
 ├── sql/
-│ └── mysql_table_schema.sql
+│   └── mysql_table_schema.sql
 │
-└── README.md
+├── README.md
+```
 
 
 ---
